@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/backend/:path*", "destination": "https://stay-media-3-model-biz.onrender.com/:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
